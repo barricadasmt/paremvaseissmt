@@ -581,6 +581,76 @@ var json__1 = {
                 "type": "Point",
                 "coordinates": [23.71052103432289, 37.952405307426815]
             }
+        }, {
+            "type": "Feature",
+            "properties": {
+                "fid": "43",
+                "Name": "Nova Constructions",
+                "info_description": "Απόλυση συναδέλφισσας αρχιτέκτονα μηχανικού με σύμβαση αορίστου χρόνου, χωρίς προειδοποίηση, αφού είχε ζητήσει επανειλημμένα να αποσαφηνιστούν τα καθήκοντα και οι αρμοδιότητές της.",
+                "info_link": "https://somt.gr/%ce%b7-%ce%b4%ce%b9%ce%b5%ce%ba%ce%b4%ce%af%ce%ba%ce%b7%cf%83%ce%b7-%cf%83%ce%b1%cf%86%cf%8e%ce%bd-%cf%8c%cf%81%cf%89%ce%bd-%ce%b5%cf%81%ce%b3%ce%b1%cf%83%ce%af%ce%b1%cf%82-%ce%b4%ce%b5%ce%bd-%ce%b5/",
+                "info_etos": "2026",
+                "ekvasi": null
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [23.712402, 37.962491]
+            }
+        }, {
+            "type": "Feature",
+            "properties": {
+                "fid": "44",
+                "Name": "ΔΕΚΑ Τεχνική",
+                "info_description": "Απόλυση εργαζόμενης μέλους του ΣΜΤ. Κοινές παρεμβάσεις ΣΜΤ και Συνδικάτου Οικοδόμων Αθήνας στην έδρα και σε εργοτάξια της εταιρείας για την ανάκληση της απόλυσης.",
+                "info_link": "https://somt.gr/%cf%80%ce%b1%cf%81%ce%b5%ce%bc%ce%b2%ce%ac%cf%83%ce%b5%ce%b9%cf%82-%cf%84%ce%bf%cf%85-%cf%83%ce%bc%cf%84-%ce%bc%ce%b5-%cf%84%ce%bf-%cf%83%cf%85%ce%bd%ce%b4%ce%b9%ce%ba%ce%ac%cf%84%ce%bf-%ce%bf%ce%b9/",
+                "info_etos": "2026",
+                "ekvasi": null
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [23.8079772, 38.0420144]
+            }
+        }, {
+            "type": "Feature",
+            "properties": {
+                "fid": "45",
+                "Name": "ΕΚΤΕΡ",
+                "info_description": "Θάνατος 27χρονου μηχανικού, εργαζόμενου της ΕΚΤΕΡ, σε εργατικό ατύχημα στο εργοτάξιο του Ελληνικού.",
+                "info_link": "https://somt.gr/27-%ce%b5%cf%84%cf%89%ce%bd-%ce%bd%ce%b5%ce%ba%cf%81%ce%bf%cf%82-%ce%bc%ce%b7%cf%87%ce%b1%ce%bd%ce%b9%ce%ba%ce%bf%cf%82-%ce%b5%cf%81%ce%b3%ce%b1%ce%b6%ce%bf%ce%bc%ce%b5%ce%bd%ce%bf%cf%82-%cf%84%ce%b7/",
+                "info_etos": "2026",
+                "ekvasi": null
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [23.7331694, 37.9746054]
+            }
+        }, {
+            "type": "Feature",
+            "properties": {
+                "fid": "46",
+                "Name": "Όμιλος Λουκάτου (Ν. Λουκάτος & Συνεργάτες Α.Ε., Stand Α.Ε., geoSTAND Ε.Ε.)",
+                "info_description": "Διαρκής παραβίαση των δικαιωμάτων των εργαζομένων και μη έγκαιρη καταβολή μισθών και επιδομάτων.",
+                "info_link": "https://somt.gr/%cf%8c%ce%bc%ce%b9%ce%bb%ce%bf%cf%82-%ce%bb%ce%bf%cf%85%ce%ba%ce%b1%cf%84%ce%bf%cf%85-%ce%bd%ce%b1-%ce%ba%ce%b1%cf%84%ce%b1%ce%b2%ce%ac%ce%bb%ce%bb%ce%bf%ce%bd%cf%84%ce%b1%ce%b9-%ce%bc%ce%b9%cf%83/",
+                "info_etos": "2026",
+                "ekvasi": null
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [23.7309443, 37.9991812]
+            }
+        }, {
+            "type": "Feature",
+            "properties": {
+                "fid": "47",
+                "Name": "Ερατοσθένης Μελετητική Α.Ε.",
+                "info_description": "Μαζικές απολύσεις, μετά από χρόνια έργων της «Πολεοδομικής Μεταρρύθμισης» χρηματοδοτούμενων από το Ταμείο Ανάκαμψης, που απέφεραν στην εταιρεία κέρδη εκατομμυρίων.",
+                "info_link": "https://somt.gr/%ce%bc%ce%b1%ce%b6%ce%b9%ce%ba%ce%ad%cf%82-%ce%b1%cf%80%ce%bf%ce%bb%cf%8d%cf%83%ce%b5%ce%b9%cf%82-%cf%83%cf%84%ce%b7%ce%bd-%ce%b5%cf%81%ce%b1%cf%84%ce%bf%cf%83%ce%b8%ce%ad%ce%bd%ce%b7%cf%82-%ce%bc/",
+                "info_etos": "2026",
+                "ekvasi": null
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [23.7518759, 37.9979827]
+            }
         }
     ]
 }
