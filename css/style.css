@@ -1,0 +1,125 @@
+@font-face { font-family: "Sofia Sans"; src: url(../fonts/sofia-sans-greek-wght-normal.woff2) format("woff2"); font-weight: 1 1000; font-display: swap; unicode-range: U+0370-03FF; }
+@font-face { font-family: "Sofia Sans"; src: url(../fonts/sofia-sans-latin-wght-normal.woff2) format("woff2"); font-weight: 1 1000; font-display: swap; unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122; }
+@font-face { font-family: "Sofia Sans Extra Condensed"; src: url(../fonts/sofia-sans-extra-condensed-greek-wght-normal.woff2) format("woff2"); font-weight: 1 1000; font-display: swap; unicode-range: U+0370-03FF; }
+@font-face { font-family: "Sofia Sans Extra Condensed"; src: url(../fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2) format("woff2"); font-weight: 1 1000; font-display: swap; unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122; }
+
+/* Τα χρώματα είναι του λογότυπου */
+:root {
+    --red: #ad1212;
+    --red-dark: #860c0c;
+    --black: #000;
+    --white: #fff;
+    --grey: #595959;
+    --line: #cfcfcf;
+    --pad: 28px;
+    --display: "Sofia Sans Extra Condensed", "Arial Narrow", sans-serif;
+    --body: "Sofia Sans", "Segoe UI", Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { font: 17px/1.5 var(--body); color: var(--black); background: var(--white); }
+p, h1, h2, h3 { margin: 0; }
+button, input, select { font: inherit; color: inherit; border-radius: 0; }
+a { color: var(--red); text-underline-offset: 3px; }
+a:hover { color: var(--red-dark); }
+:focus-visible { outline: 3px solid var(--black); outline-offset: 2px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.layout { display: grid; grid-template-columns: 440px 1fr; height: 100vh; height: 100dvh; }
+.panel { overflow-y: auto; border-right: 2px solid var(--black); }
+.map-wrap { position: relative; isolation: isolate; min-width: 0; }
+#map { position: absolute; inset: 0; background: #363636; font-family: var(--body); }
+
+/* Εισαγωγή */
+.intro { padding: 16px var(--pad) 28px; }
+.brand { position: relative; }
+.brand img { display: block; width: 100%; height: auto; }
+/* το κείμενο κάθεται στο κενό κάτω από τη διαγώνιο του λογότυπου */
+.brand p { position: absolute; left: 3%; bottom: 0; font-size: 14px; line-height: 1.15; font-weight: 600; }
+.intro h1 { margin: 24px 0 12px; font: 800 44px/.98 var(--display); text-wrap: balance; }
+.call { margin-top: 20px; }
+.cta { display: block; margin-top: 14px; padding: 13px 18px; background: var(--red); color: var(--white); font-weight: 700; font-size: 19px; text-align: center; text-decoration: none; }
+.cta:hover { background: var(--black); color: var(--white); }
+
+/* Αναζήτηση */
+.filters { position: sticky; top: 0; z-index: 2; display: grid; grid-template-columns: 1fr auto; padding: 14px var(--pad) 10px; background: var(--white); border-top: 2px solid var(--black); }
+.filters input, .filters select { height: 46px; padding: 0 12px; border: 2px solid var(--black); background: var(--white); min-width: 0; }
+.filters select { border-left: 0; cursor: pointer; }
+.filters input::placeholder { color: var(--grey); opacity: 1; }
+#count { grid-column: 1 / -1; margin-top: 8px; font-size: 15px; color: var(--grey); }
+
+/* Λίστα */
+.year { padding: 22px var(--pad) 4px; font: 800 30px/1 var(--display); color: var(--red); }
+.item { border-bottom: 1px solid var(--line); scroll-margin-top: 104px; }
+.item h3 { font: inherit; }
+.item h3 button { display: block; width: 100%; padding: 12px var(--pad); border: 0; background: none; text-align: left; font-weight: 600; line-height: 1.3; cursor: pointer; overflow-wrap: anywhere; }
+.item h3 button:hover { color: var(--red); }
+.item h3 button:focus-visible { outline-offset: -3px; }
+.item.open { background: var(--black); color: var(--white); border-color: var(--black); }
+.item.open h3 button { padding-top: 18px; font: 800 28px/1.05 var(--display); }
+.item.open h3 button:hover { color: var(--white); }
+.item.open :focus-visible { outline-color: var(--white); }
+.details { padding: 0 var(--pad) 22px; }
+.details .text { white-space: pre-line; overflow-wrap: anywhere; }
+.details .outcome { margin-top: 14px; padding: 10px 14px; background: var(--red); font-weight: 600; }
+.details .links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 14px; }
+.details a, .details .show-map { padding: 4px 0; border: 0; background: none; color: var(--white); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.details .show-map { display: none; }
+.empty { padding: 24px var(--pad); }
+.empty button { display: block; margin-top: 12px; padding: 10px 16px; border: 2px solid var(--black); background: var(--white); font-weight: 600; cursor: pointer; }
+
+footer { padding: 36px var(--pad) 32px; }
+.slogan { font: 800 32px/1.02 var(--display); color: var(--red); text-wrap: balance; }
+footer nav { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 18px; font-weight: 600; }
+footer nav a { padding: 6px 0; color: var(--black); }
+
+/* Χάρτης: σκούρο υπόβαθρο, κόκκινα μπλοκ με λευκές ακμές, λευκό το επιλεγμένο */
+/* ανοίγει το μαύρο σε ανθρακί· μεγαλύτερο brightness = πιο ανοιχτό γκρι */
+.basemap { filter: contrast(.75) brightness(1.25); }
+.block { background: none; border: 0; }
+.block svg { display: block; overflow: visible; }
+.block path { fill: var(--red); stroke: var(--white); stroke-width: 1.5; stroke-linejoin: round; }
+.block .course { fill: none; stroke-width: 1.1; }
+.block text { fill: var(--white); font: 800 19px var(--display); text-anchor: middle; }
+.block:hover path:not(.course) { fill: var(--red-dark); }
+.block.on path { fill: var(--white); stroke: var(--black); }
+.block.on text { fill: var(--black); }
+.block.on:hover path:not(.course) { fill: var(--white); }
+.block.on .course { fill: none; }
+.block:focus-visible { outline: 3px solid var(--white); outline-offset: 3px; }
+
+.leaflet-tooltip.name { max-width: 260px; width: max-content; white-space: normal; padding: 6px 10px; border: 0; border-radius: 0; box-shadow: none; background: var(--white); color: var(--black); font: 600 15px/1.25 var(--body); }
+.leaflet-tooltip.name::before { display: none; }
+.map-wrap .leaflet-bar, .map-wrap .leaflet-control-geocoder { border: 2px solid var(--black); border-radius: 0; box-shadow: none; }
+.map-wrap .leaflet-bar a { width: 38px; height: 38px; line-height: 36px; border-radius: 0; color: var(--black); border-color: var(--black); }
+.map-wrap .leaflet-bar a.leaflet-disabled { color: #999; }
+.map-wrap .leaflet-control-geocoder-icon { width: 38px; height: 38px; border-radius: 0; background: var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4'%3E%3Ccircle cx='10' cy='10' r='6'/%3E%3Cpath d='M14.5 14.5 21 21'/%3E%3C/svg%3E") center/22px no-repeat; }
+.map-wrap .leaflet-control-geocoder-form input { height: 38px; font: 16px var(--body); }
+.map-wrap .leaflet-control-attribution { font: 12px var(--body); background: rgba(0, 0, 0, .7); color: #ccc; }
+.map-wrap .leaflet-control-attribution a { color: var(--white); }
+.views { position: absolute; left: 16px; top: 16px; z-index: 1000; display: flex; }
+.views button { height: 42px; padding: 0 16px; border: 2px solid var(--black); background: var(--white); font-weight: 600; cursor: pointer; }
+.views button + button { border-left: 0; }
+.views button:hover { background: var(--black); color: var(--white); }
+.picked { display: none; }
+
+@media (max-width: 1000px) and (min-width: 761px) { .layout { grid-template-columns: 360px 1fr; } :root { --pad: 20px; } .intro h1 { font-size: 38px; } }
+
+/* Κινητό: εισαγωγή, χάρτης, λίστα */
+@media (max-width: 760px) {
+    :root { --pad: 20px; }
+    .layout { display: flex; flex-direction: column; height: auto; }
+    .panel { display: contents; }
+    .intro { order: 1; }
+    .map-wrap { order: 2; height: 62vh; height: 62svh; border-block: 2px solid var(--black); scroll-margin-top: 0; }
+    .companies { order: 3; }
+    .filters { border-top: 0; }
+    .intro h1 { font-size: 40px; }
+    .views { left: 10px; top: 10px; }
+    .details .show-map { display: inline-block; }
+    .picked:not([hidden]) { position: absolute; inset: auto 0 0; z-index: 1001; display: block; padding: 12px var(--pad); border: 0; background: var(--white); color: var(--black); text-align: left; font-weight: 600; line-height: 1.3; cursor: pointer; }
+    .map-wrap:has(.picked:not([hidden])) .leaflet-bottom { bottom: 72px; }
+    .picked span { display: block; font-weight: 400; text-decoration: underline; text-underline-offset: 3px; }
+}
+@media (prefers-reduced-motion: no-preference) { .panel, html { scroll-behavior: smooth; } }
